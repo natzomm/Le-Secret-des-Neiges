@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Le Secret des Neiges</title>
+    <link rel="icon" href="assets/etoile.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="config.js"></script>
+    <script defer src="jeu.js"></script>
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+    <main id="stage">
+      <div id="hud"></div>
+      <div id="context"></div>
+      <div id="overlay">
+        <div class="loading">
+          <img src="assets/etoile.svg" alt="" />
+          <p>Le village se réveille…</p>
+          <progress max="1" value="0"></progress>
+        </div>
+      </div>
+      <div id="toast" role="status"></div>
+    </main>
+  </body>
+</html>

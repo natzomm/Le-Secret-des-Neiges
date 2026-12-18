@@ -1,0 +1,13 @@
+node_modules/
+art/
+test-results/
+*.log
+/dist/
+/jeu.js
+/*.zip
+/.env*
+/assets/finale/*
+!/assets/finale/photo.png
+# Documentation locale et notes de création
+/README.md
+/ILLUSTRATIONS.md

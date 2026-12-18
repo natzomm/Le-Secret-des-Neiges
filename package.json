@@ -1,0 +1,24 @@
+{
+  "name": "escape-game",
+  "version": "1.0.0",
+  "description": "Aventure de Noël pour ordinateur",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "build": "node scripts/build.mjs --prod",
+    "dev": "node scripts/build.mjs",
+    "e2e": "node tests/game.mjs",
+    "layout": "node tests/layout.mjs",
+    "format": "prettier --write src tests scripts style.css index.html"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@fontsource/berkshire-swash": "^5.3.1",
+    "@fontsource/fraunces": "^5.3.2",
+    "@fontsource/nunito": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.0",
+    "prettier": "^3.10.3",
+    "sharp": "^0.35.6"
+  },
+  "private": true
+}
